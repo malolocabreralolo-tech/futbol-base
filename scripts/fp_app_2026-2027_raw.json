@@ -51,13 +51,13 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-10T17:30:22",
-  "2026-11-29": "2026-12-10T17:30:22",
+  "2026-11-28": "2026-12-10T21:20:06",
+  "2026-11-29": "2026-12-10T21:20:06",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-10T17:30:22",
-  "2026-12-06": "2026-12-10T17:30:22",
-  "2026-12-10": "2026-12-10T17:30:22"
+  "2026-12-05": "2026-12-10T21:20:06",
+  "2026-12-06": "2026-12-10T21:20:06",
+  "2026-12-10": "2026-12-10T21:20:06"
  },
  "ligas": {
   "121": {
@@ -51721,8 +51721,8 @@
    ],
    "racha_visitante": [
     "V",
-    "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -52032,7 +52032,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.68316790,-14.00936970",
+   "campo_gps": "https://goo.gl/maps/BpajAkETDkjNu8hm6",
    "campo_latitud": "28.68316790",
    "campo_longitud": "-14.00936970",
    "club_padre_local": "El Cotillo",
@@ -52040,15 +52040,15 @@
    "escudo_local": "100x100cotillo2016.png",
    "escudo_visitante": "200x200eurolajares.png",
    "estadio": "El Cotillo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-10 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 7,
    "hora_inicio": null,
    "id": 22144,
    "id_local": 1814,
@@ -52066,14 +52066,14 @@
    "racha_local": [
     "D",
     "D",
-    "D",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -84147,7 +84147,8 @@
     "D"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -84192,6 +84193,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -84254,7 +84256,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.85893350,-15.39102560",
+   "campo_gps": "https://goo.gl/maps/Ks8x6ZHjpiZpBhZ29",
    "campo_latitud": "27.85893350",
    "campo_longitud": "-15.39102560",
    "club_padre_local": "CD Arinaga",
@@ -84262,15 +84264,15 @@
    "escudo_local": "100x100arinaga.png",
    "escudo_visitante": "sanfernandoEscudo.png",
    "estadio": "Mun. Arinaga",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-10 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 27173,
    "id_local": 2600,
@@ -84287,9 +84289,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,

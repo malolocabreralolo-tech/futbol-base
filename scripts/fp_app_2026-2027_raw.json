@@ -51,14 +51,14 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-11T19:10:10",
-  "2026-11-29": "2026-12-11T19:10:10",
+  "2026-11-28": "2026-12-11T20:04:54",
+  "2026-11-29": "2026-12-11T20:04:54",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-11T19:10:10",
-  "2026-12-06": "2026-12-11T19:10:10",
+  "2026-12-05": "2026-12-11T20:04:54",
+  "2026-12-06": "2026-12-11T20:04:54",
   "2026-12-10": "2026-12-11T03:07:29",
-  "2026-12-11": "2026-12-11T19:10:10"
+  "2026-12-11": "2026-12-11T20:04:54"
  },
  "ligas": {
   "121": {
@@ -30678,15 +30678,15 @@
    "escudo_local": "100x100moya.png",
    "escudo_visitante": "escudoRoqueAmagro.png",
    "estadio": "Moya",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "2` - Lucas \r\n38` - Lucas",
+   "goleadores_visitante": "25` - Adriel \r\n41` - Hugo \r\n59` - Yeudiel (PP)",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 19073,
    "id_local": 1332,
@@ -30703,21 +30703,21 @@
    "permitir_comentarios": 0,
    "permitir_comentarios_liga": 0,
    "racha_local": [
-    "V",
     "D",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "V",
     "D",
     "E",
+    "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Roque Amagro"
   },
@@ -30733,14 +30733,14 @@
    "escudo_local": "100x100guia.png",
    "escudo_visitante": "100x100firgas.png",
    "estadio": "Guía",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "6` - Hugo \r\n8` - Hugo \r\n12` - Carlos (P)\r\n20` - Fernando \r\n24` - Fernando \r\n26` - Fernando \r\n45` - Hugo \r\n55` - Lucas \r\n59` - Gonzalo",
+   "goleadores_visitante": "",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 9,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 19074,
@@ -30759,10 +30759,10 @@
    "permitir_comentarios_liga": 0,
    "racha_local": [
     "D",
-    "D",
     "V",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -30771,8 +30771,8 @@
     "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD Firgas"
   },
@@ -42691,6 +42691,7 @@
     "V",
     "V",
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -42976,15 +42977,15 @@
    "escudo_local": "tableroEscudo.png",
    "escudo_visitante": "100x100carrizal.png",
    "estadio": "Eleuterio Valerón",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "3` - Daniel \r\n26` - Lennon \r\n44` - Lennon",
+   "goleadores_visitante": "23` - Nain \r\n41` - Josue",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 19542,
    "id_local": 1375,
@@ -43002,8 +43003,8 @@
    "permitir_comentarios_liga": 0,
    "racha_local": [
     "V",
-    "V",
     "D",
+    "V",
     "V",
     "V"
    ],
@@ -43011,10 +43012,11 @@
     "V",
     "V",
     "D",
+    "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Unión Carrizal"
   },
@@ -57254,11 +57256,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D",
     "V",
     "D",
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -57649,15 +57651,15 @@
    "escudo_local": "f-200x200tarajalejo.png",
    "escudo_visitante": "f-200x200tarajalejo.png",
    "estadio": "Tuineje",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "38` - Derek \r\n59` - Joel",
+   "goleadores_visitante": "15` - Raul \r\n24` - German \r\n52` - Niklas \r\n59` - Lokman\r\n59` - Lokman",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 22263,
    "id_local": 1843,
@@ -57680,14 +57682,14 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "D",
     "D",
-    "D"
+    "D",
+    "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "UD Tarajalejo"
   },
@@ -64079,7 +64081,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V"
@@ -64141,7 +64144,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.12680540,-15.66542390",
+   "campo_gps": "https://maps.app.goo.gl/3NMDXX95i6btRNLR9",
    "campo_latitud": "28.12680540",
    "campo_longitud": "-15.66542390",
    "club_padre_local": "Gáldar CF",
@@ -64149,15 +64152,15 @@
    "escudo_local": "galdarEscudoColor.png",
    "escudo_visitante": "100x100veteranos.png",
    "estadio": "Venancio Monzón",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:15:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "10` - Ian \r\n51` - Ian",
+   "goleadores_visitante": "23` - Diego \r\n26` - Rodrigo \r\n43` - Alvaro \r\n58` - Diego \r\n59` - Rodrigo",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 5,
    "hora_inicio": null,
    "id": 25875,
    "id_local": 2477,
@@ -64174,13 +64177,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "E"
-   ],
-   "racha_visitante": [
+    "E",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "racha_visitante": [
+    "D",
+    "V"
+   ],
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "CD Veteranos"
   },
@@ -66509,8 +66514,8 @@
    "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "3` - Alejandro \r\n9` - Alejandro \r\n11` - Alejandro \r\n15` - Alejandro \r\n16` - Brian \r\n35` - Iker \r\n37` - Iker \r\n52` - Brian \r\n59` - Brian",
+   "goleadores_visitante": "4` - Liam \r\n48` - Eric",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 9,
@@ -66538,8 +66543,8 @@
     "V",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "UD Telde"
   },
@@ -71134,6 +71139,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -71253,14 +71259,14 @@
    "escudo_local": "100x100ingenio.png",
    "escudo_visitante": "sanfernandoEscudo.png",
    "estadio": "Cristóbal Herrera",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "5` - Vianney \r\n6` - Yordan Aray \r\n23` - Neizan Nestor \r\n36` - Darek \r\n50` - Aitor",
+   "goleadores_visitante": "",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 5,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26271,
@@ -71278,13 +71284,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "San Fernando"
   },
@@ -75846,10 +75854,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -75897,6 +75907,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -75942,6 +75953,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -76013,14 +76025,14 @@
    "escudo_local": "arguineguinEscudo.png",
    "escudo_visitante": "100x100guiniguada2016.png",
    "estadio": "Arguineguín",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "2` - Morey \r\n5` - Darinel \r\n7` - Thiago \r\n10` - Youssef \r\n20` - Youssef \r\n22` - Youssef \r\n27` - Isabella \r\n29` - Morey \r\n31` - Izan \r\n33` - Isabella \r\n35` - Lucas \r\n47` - Gabriel \r\n50` - Morey \r\n53` - Darinel \r\n56` - Darinel \r\n57` - Miguel \r\n58` - Youssef",
+   "goleadores_visitante": "",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 17,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26536,
@@ -76038,13 +76050,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "E"
+    "E",
+    "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Guiniguada B"
   },
@@ -76060,15 +76074,15 @@
    "escudo_local": "100x100valsequillo.png",
    "escudo_visitante": "100x100lomoblanco.png",
    "estadio": "Valsequillo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "38` - Milan \r\n45` - Alyson \r\n51` - Alain \r\n59` - Ian (P)",
+   "goleadores_visitante": "9` - Pablo \r\n25` - álvaro",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 4,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26537,
    "id_local": 2543,
@@ -76085,13 +76099,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "E"
+    "E",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Lomo Blanco"
   },
@@ -80687,7 +80703,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D"
@@ -80738,6 +80755,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -80757,15 +80775,15 @@
    "escudo_local": "doramasEscudo.png",
    "escudo_visitante": "100x100cerruda.png",
    "estadio": "Cruce Arinaga",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "1` - Hugo \r\n3` - Pablo \r\n5` - Pablo \r\n8` - Hugo \r\n14` - Juan \r\n15` - Pablo \r\n29` - Adrian \r\n46` - Hugo \r\n54` - Ardiel \r\n56` - Jordan",
+   "goleadores_visitante": "32` - Nabi \r\n38` - Lucas \r\n43` - Sanad \r\n45` - Laurent \r\n55` - Laurent \r\n60` - Lucas",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 10,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 26931,
    "id_local": 2581,
@@ -80782,13 +80800,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Cerruda B"
   },
@@ -82949,6 +82969,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
    "tecnico_local": "",
@@ -83042,7 +83063,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D"
@@ -83064,15 +83086,15 @@
    "escudo_local": "100x100goleta.png",
    "escudo_visitante": "100x100sanantonio2016.png",
    "estadio": "Cirilo Lorenzo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "1` - Gabriel \r\n17` - Gabriel \r\n21` - Nas \r\n37` - Gabriel \r\n48` - Eric \r\n50` - Dylan \r\n52` - Gabriel \r\n57` - Dylan",
+   "goleadores_visitante": "32` - Noel",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 8,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 27062,
    "id_local": 2587,
@@ -83089,13 +83111,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "San Antonio"
   },
@@ -84961,6 +84985,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -85130,15 +85155,15 @@
    "escudo_local": "estrellaEscudo.png",
    "escudo_visitante": "100x100sanpedromartir.png",
    "estadio": "Las Palmitas",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "1` - Laura \r\n3` - Laura \r\n4` - Ian \r\n9` - Ian \r\n13` - Ian \r\n14` - Yadiel \r\n18` - Diego \r\n34` - Dylan \r\n36` - Yadiel \r\n41` - Laura \r\n45` - Laura \r\n49` - Ian \r\n54` - Teray \r\n57` - Raul",
+   "goleadores_visitante": "51` - Abdelhamid",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 14,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 27174,
    "id_local": 2594,
@@ -85155,13 +85180,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "San Pedro B"
   },
@@ -87254,6 +87281,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -87347,6 +87375,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -87395,10 +87424,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -87458,15 +87489,15 @@
    "escudo_local": "100x100unionmarina.png",
    "escudo_visitante": "udTeldeEscudo.png",
    "estadio": "MN Naño",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "",
+   "goleadores_visitante": "10` - Dashiell \r\n18` - Jorge \r\n19` - Jaime \r\n24` - Ruben \r\n26` - Gael \r\n29` - Iker \r\n41` - Dashiell \r\n46` - Pablo \r\n59` - Ruben \r\n65` - Aram \r\n69` - Aram",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 11,
    "hora_inicio": null,
    "id": 27305,
    "id_local": 2606,
@@ -87483,13 +87514,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Telde C"
   },
@@ -87505,15 +87538,15 @@
    "escudo_local": "100x100castillo.png",
    "escudo_visitante": "100x100lasmajoreras.png",
    "estadio": "Castillo Romeral",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 17:30:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "3` - Izan \r\n16` - Neizan",
+   "goleadores_visitante": "14` - Adexe \r\n26` - Mohamed \r\n29` - Mohamed \r\n59` - Izan",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 4,
    "hora_inicio": null,
    "id": 27306,
    "id_local": 2614,
@@ -87530,13 +87563,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Las Majoreras"
   },
@@ -87552,15 +87587,15 @@
    "escudo_local": "100x100guia.png",
    "escudo_visitante": "100x100puertoslaspalmas.png",
    "estadio": "Guía",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-11 18:00:00",
-   "goleadores_local": null,
-   "goleadores_visitante": null,
+   "goleadores_local": "35` - Martin",
+   "goleadores_visitante": "7` - Pablo \r\n11` - Martin \r\n24` - Rafael \r\n29` - Carlos \r\n32` - Martin \r\n42` - Pablo \r\n50` - Carlos \r\n51` - Pablo \r\n53` - Rafael \r\n55` - Martin \r\n56` - Noah",
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 11,
    "hora_inicio": null,
    "id": 27307,
    "id_local": 2608,
@@ -87577,13 +87612,15 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
-   "tecnico_local": null,
-   "tecnico_visitante": null,
+   "tecnico_local": "",
+   "tecnico_visitante": "",
    "total_comentarios": 0,
    "visitante": "Puertos LP B"
   },

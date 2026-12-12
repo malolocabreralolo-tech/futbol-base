@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-12T13:51:19",
-  "2026-11-29": "2026-12-12T13:51:19",
+  "2026-11-28": "2026-12-12T14:46:56",
+  "2026-11-29": "2026-12-12T14:46:56",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-12T13:51:19",
-  "2026-12-06": "2026-12-12T13:51:19",
+  "2026-12-05": "2026-12-12T14:46:56",
+  "2026-12-06": "2026-12-12T14:46:56",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-12T13:51:19"
+  "2026-12-12": "2026-12-12T14:46:56"
  },
  "ligas": {
   "121": {
@@ -30891,7 +30891,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.14848010,-15.52869610",
+   "campo_gps": "https://maps.app.goo.gl/d1t8SH5uTWhkSMuo6",
    "campo_latitud": "28.14848010",
    "campo_longitud": "-15.52869610",
    "club_padre_local": "Arucas CF",
@@ -30899,15 +30899,15 @@
    "escudo_local": "100x100arucas.png",
    "escudo_visitante": "100x100cardones.png",
    "estadio": "Manuel Pablo",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 9,
+   "goles_visitante": 1,
    "hora_inicio": null,
    "id": 19077,
    "id_local": 1339,
@@ -82176,7 +82176,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -82229,7 +82230,8 @@
     "V"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -82537,7 +82539,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.09906720,-15.48437460",
+   "campo_gps": "https://maps.app.goo.gl/ZP8qtd4DuuT1Ybzd8",
    "campo_latitud": "28.09906720",
    "campo_longitud": "-15.48437460",
    "club_padre_local": "Corazón Mª",
@@ -82545,15 +82547,15 @@
    "escudo_local": "200x200claret.png",
    "escudo_visitante": "100x100lashuesas2017.png",
    "estadio": "Colegio Claret",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-12 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26934,
    "id_local": 2575,
@@ -82570,10 +82572,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,

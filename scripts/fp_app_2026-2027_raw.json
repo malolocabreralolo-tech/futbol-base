@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-12T22:54:49",
-  "2026-11-29": "2026-12-12T22:54:49",
+  "2026-11-28": "2026-12-12T23:53:25",
+  "2026-11-29": "2026-12-12T23:53:25",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-12T22:54:49",
-  "2026-12-06": "2026-12-12T22:54:49",
+  "2026-12-05": "2026-12-12T23:53:25",
+  "2026-12-06": "2026-12-12T23:53:25",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-12T22:54:49"
+  "2026-12-12": "2026-12-12T23:53:25"
  },
  "ligas": {
   "121": {
@@ -34753,7 +34753,7 @@
    "tecnico_visitante": null,
    "total_comentarios": 0,
    "visitante": "CD Batán",
-   "visitante_retirado": 0
+   "visitante_retirado": 1
   },
   "19226": {
    "arbitro_principal_nombre": null,
@@ -35013,7 +35013,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "CD Batán",
-   "local_retirado": 0,
+   "local_retirado": 1,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -43197,7 +43197,7 @@
    "jornada": 7,
    "liga_id": 149,
    "local": "CD Futboltec",
-   "local_retirado": 0,
+   "local_retirado": 1,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
@@ -58255,7 +58255,7 @@
    "tecnico_visitante": null,
    "total_comentarios": 0,
    "visitante": "Costa Calma",
-   "visitante_retirado": 0
+   "visitante_retirado": 1
   },
   "22256": {
    "arbitro_principal_nombre": null,

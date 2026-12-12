@@ -51,15 +51,15 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-12T21:59:56",
-  "2026-11-29": "2026-12-12T21:59:56",
+  "2026-11-28": "2026-12-12T22:54:49",
+  "2026-11-29": "2026-12-12T22:54:49",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-12T21:59:56",
-  "2026-12-06": "2026-12-12T21:59:56",
+  "2026-12-05": "2026-12-12T22:54:49",
+  "2026-12-06": "2026-12-12T22:54:49",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-12T21:59:56"
+  "2026-12-12": "2026-12-12T22:54:49"
  },
  "ligas": {
   "121": {
@@ -30584,6 +30584,7 @@
    "jornada": 7,
    "liga_id": 146,
    "local": "San Nicolás",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 1",
@@ -30610,7 +30611,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Isidro"
+   "visitante": "San Isidro",
+   "visitante_retirado": 0
   },
   "19072": {
    "arbitro_principal_nombre": null,
@@ -30860,6 +30862,7 @@
    "jornada": 8,
    "liga_id": 146,
    "local": "UD Atalaya",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 1",
    "pen_local": "",
@@ -30885,7 +30888,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Nicolás"
+   "visitante": "San Nicolás",
+   "visitante_retirado": 0
   },
   "19077": {
    "arbitro_principal_nombre": null,
@@ -30915,6 +30919,7 @@
    "jornada": 8,
    "liga_id": 146,
    "local": "Arucas CF",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 1",
    "pen_local": "",
@@ -30940,7 +30945,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Cardones"
+   "visitante": "CD Cardones",
+   "visitante_retirado": 0
   },
   "19078": {
    "escudo_local": "escudoGuayarmina.png",
@@ -34551,6 +34557,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "LM Huracán",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34577,7 +34584,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Tamaraceite"
+   "visitante": "UD Tamaraceite",
+   "visitante_retirado": 0
   },
   "19223": {
    "arbitro_principal_nombre": null,
@@ -34607,6 +34615,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "CD Glaucus",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34633,7 +34642,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Viera"
+   "visitante": "Unión Viera",
+   "visitante_retirado": 0
   },
   "19224": {
    "arbitro_principal_nombre": null,
@@ -34663,6 +34673,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "Arucas B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34689,7 +34700,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Acodetti CF"
+   "visitante": "Acodetti CF",
+   "visitante_retirado": 0
   },
   "19225": {
    "arbitro_principal_nombre": null,
@@ -34719,6 +34731,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "San Mateo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34739,7 +34752,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Batán"
+   "visitante": "CD Batán",
+   "visitante_retirado": 0
   },
   "19226": {
    "arbitro_principal_nombre": null,
@@ -34769,6 +34783,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "Atl. Angostura",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34795,7 +34810,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "AD Huracán"
+   "visitante": "AD Huracán",
+   "visitante_retirado": 0
   },
   "19227": {
    "arbitro_principal_nombre": null,
@@ -34825,6 +34841,7 @@
    "jornada": 7,
    "liga_id": 147,
    "local": "RC Victoria",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
@@ -34851,7 +34868,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Bachicán LM"
+   "visitante": "Atl. Bachicán LM",
+   "visitante_retirado": 0
   },
   "19228": {
    "arbitro_principal_nombre": null,
@@ -34881,6 +34899,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "Villa SB",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -34906,7 +34925,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Glaucus"
+   "visitante": "CD Glaucus",
+   "visitante_retirado": 0
   },
   "19229": {
    "arbitro_principal_nombre": null,
@@ -34936,6 +34956,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "Atl. Bachicán LM",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -34961,7 +34982,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arucas B"
+   "visitante": "Arucas B",
+   "visitante_retirado": 0
   },
   "19230": {
    "arbitro_principal_nombre": null,
@@ -34991,6 +35013,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "CD Batán",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -35010,7 +35033,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "RC Victoria"
+   "visitante": "RC Victoria",
+   "visitante_retirado": 0
   },
   "19231": {
    "arbitro_principal_nombre": null,
@@ -35040,6 +35064,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "AD Huracán",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -35065,7 +35090,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Mateo"
+   "visitante": "San Mateo",
+   "visitante_retirado": 0
   },
   "19232": {
    "arbitro_principal_nombre": null,
@@ -35095,6 +35121,7 @@
    "jornada": 8,
    "liga_id": 147,
    "local": "UD Tamaraceite",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 2",
    "pen_local": "",
@@ -35120,7 +35147,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Angostura"
+   "visitante": "Atl. Angostura",
+   "visitante_retirado": 0
   },
   "19233": {
    "campo_gps": "https://maps.app.goo.gl/4FKVo3JWtXwB9VyY8",
@@ -38907,6 +38935,7 @@
    "jornada": 7,
    "liga_id": 148,
    "local": "CD Veteranos",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
@@ -38933,7 +38962,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Huesas"
+   "visitante": "Las Huesas",
+   "visitante_retirado": 0
   },
   "19381": {
    "arbitro_principal_nombre": null,
@@ -38963,6 +38993,7 @@
    "jornada": 7,
    "liga_id": 148,
    "local": "Maspa Training B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
@@ -38989,7 +39020,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Acodetti B"
+   "visitante": "Acodetti B",
+   "visitante_retirado": 0
   },
   "19382": {
    "arbitro_principal_nombre": null,
@@ -39019,6 +39051,7 @@
    "jornada": 7,
    "liga_id": 148,
    "local": "Tamaraceite B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
@@ -39045,7 +39078,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "La Garita"
+   "visitante": "La Garita",
+   "visitante_retirado": 0
   },
   "19383": {
    "arbitro_principal_nombre": null,
@@ -39075,6 +39109,7 @@
    "jornada": 7,
    "liga_id": 148,
    "local": "UD Valsequillo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
@@ -39101,7 +39136,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Gran Canaria"
+   "visitante": "Gran Canaria",
+   "visitante_retirado": 0
   },
   "19384": {
    "arbitro_principal_nombre": null,
@@ -39131,6 +39167,7 @@
    "jornada": 8,
    "liga_id": 148,
    "local": "Ingenio B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
    "pen_local": "",
@@ -39156,7 +39193,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Veteranos"
+   "visitante": "CD Veteranos",
+   "visitante_retirado": 0
   },
   "19385": {
    "arbitro_principal_nombre": null,
@@ -39186,6 +39224,7 @@
    "jornada": 8,
    "liga_id": 148,
    "local": "UD Telde",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
    "pen_local": "",
@@ -39211,7 +39250,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Heidelberg"
+   "visitante": "Heidelberg",
+   "visitante_retirado": 0
   },
   "19386": {
    "arbitro_principal_nombre": null,
@@ -39241,6 +39281,7 @@
    "jornada": 8,
    "liga_id": 148,
    "local": "Gran Canaria",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
    "pen_local": "",
@@ -39266,7 +39307,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Maspa Training B"
+   "visitante": "Maspa Training B",
+   "visitante_retirado": 0
   },
   "19387": {
    "arbitro_principal_nombre": null,
@@ -39296,6 +39338,7 @@
    "jornada": 8,
    "liga_id": 148,
    "local": "La Garita",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
    "pen_local": "",
@@ -39321,7 +39364,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Valsequillo"
+   "visitante": "UD Valsequillo",
+   "visitante_retirado": 0
   },
   "19388": {
    "arbitro_principal_nombre": null,
@@ -39351,6 +39395,7 @@
    "jornada": 8,
    "liga_id": 148,
    "local": "CD Calero",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 3",
    "pen_local": "",
@@ -39376,7 +39421,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Doramas B"
+   "visitante": "CD Doramas B",
+   "visitante_retirado": 0
   },
   "19389": {
    "campo_gps": "https://goo.gl/maps/vJqqrw1kwP4tNWsB6",
@@ -43093,6 +43139,7 @@
    "jornada": 7,
    "liga_id": 149,
    "local": "Unión Carrizal",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
@@ -43119,7 +43166,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Maspa Training"
+   "visitante": "Maspa Training",
+   "visitante_retirado": 0
   },
   "19537": {
    "arbitro_principal_nombre": null,
@@ -43149,6 +43197,7 @@
    "jornada": 7,
    "liga_id": 149,
    "local": "CD Futboltec",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
@@ -43169,7 +43218,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Arguineguín"
+   "visitante": "CD Arguineguín",
+   "visitante_retirado": 0
   },
   "19538": {
    "arbitro_principal_nombre": null,
@@ -43255,6 +43305,7 @@
    "jornada": 7,
    "liga_id": 149,
    "local": "San Fernando",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
@@ -43281,7 +43332,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Ingenio"
+   "visitante": "CD Ingenio",
+   "visitante_retirado": 0
   },
   "19540": {
    "arbitro_principal_nombre": null,
@@ -43464,6 +43516,7 @@
    "jornada": 8,
    "liga_id": 149,
    "local": "Maspa Training",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
    "pen_local": "",
@@ -43489,7 +43542,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Fernando"
+   "visitante": "San Fernando",
+   "visitante_retirado": 0
   },
   "19544": {
    "arbitro_principal_nombre": null,
@@ -43519,6 +43573,7 @@
    "jornada": 8,
    "liga_id": 149,
    "local": "CD Doramas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
    "pen_local": "",
@@ -43544,7 +43599,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Vecindario"
+   "visitante": "UD Vecindario",
+   "visitante_retirado": 0
   },
   "19545": {
    "arbitro_principal_nombre": null,
@@ -43574,6 +43630,7 @@
    "jornada": 8,
    "liga_id": 149,
    "local": "CD Cerruda",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 4",
    "pen_local": "",
@@ -43599,7 +43656,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Pedro"
+   "visitante": "San Pedro",
+   "visitante_retirado": 0
   },
   "19546": {
    "escudo_local": "100x100sanpedromartir.png",
@@ -46269,6 +46327,7 @@
    "jornada": 7,
    "liga_id": 183,
    "local": "Juv. Marítima",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 1",
@@ -46295,7 +46354,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Tahiche"
+   "visitante": "CD Tahiche",
+   "visitante_retirado": 0
   },
   "21982": {
    "arbitro_principal_nombre": null,
@@ -46325,6 +46385,7 @@
    "jornada": 7,
    "liga_id": 183,
    "local": "Pto. del Carmen",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 1",
@@ -46345,7 +46406,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Palmeiros"
+   "visitante": "UD Palmeiros",
+   "visitante_retirado": 0
   },
   "21983": {
    "arbitro_principal_nombre": null,
@@ -47611,6 +47673,7 @@
    "jornada": 7,
    "liga_id": 184,
    "local": "San Bartolomé B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 2",
@@ -47637,7 +47700,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Palmeiros B"
+   "visitante": "Palmeiros B",
+   "visitante_retirado": 0
   },
   "22009": {
    "arbitro_principal_nombre": null,
@@ -47723,6 +47787,7 @@
    "jornada": 7,
    "liga_id": 184,
    "local": "CD Arrecife",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 2",
@@ -47749,7 +47814,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "US Yaiza"
+   "visitante": "US Yaiza",
+   "visitante_retirado": 0
   },
   "22011": {
    "arbitro_principal_nombre": null,
@@ -49015,6 +49081,7 @@
    "jornada": 7,
    "liga_id": 185,
    "local": "UD Lanzarote",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 3",
@@ -49041,7 +49108,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Bartolomé D"
+   "visitante": "San Bartolomé D",
+   "visitante_retirado": 0
   },
   "22037": {
    "arbitro_principal_nombre": null,
@@ -49071,6 +49139,7 @@
    "jornada": 7,
    "liga_id": 185,
    "local": "Pto. del Carmen",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 3",
@@ -49097,7 +49166,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "O. Marítima C"
+   "visitante": "O. Marítima C",
+   "visitante_retirado": 0
   },
   "22038": {
    "arbitro_principal_nombre": null,
@@ -49127,6 +49197,7 @@
    "jornada": 7,
    "liga_id": 185,
    "local": "Sporting Tías C",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 3",
@@ -49153,7 +49224,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Inter PH C"
+   "visitante": "Inter PH C",
+   "visitante_retirado": 0
   },
   "22067": {
    "arbitro_principal_nombre": null,
@@ -50363,6 +50435,7 @@
    "jornada": 7,
    "liga_id": 186,
    "local": "Sporting Tías B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 4",
@@ -50389,7 +50462,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Bartolomé"
+   "visitante": "San Bartolomé",
+   "visitante_retirado": 0
   },
   "22092": {
    "arbitro_principal_nombre": null,
@@ -50419,6 +50493,7 @@
    "jornada": 7,
    "liga_id": 186,
    "local": "CD Tinajo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 4",
@@ -50445,7 +50520,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Lomo B"
+   "visitante": "Lomo B",
+   "visitante_retirado": 0
   },
   "22093": {
    "arbitro_principal_nombre": null,
@@ -50475,6 +50551,7 @@
    "jornada": 7,
    "liga_id": 186,
    "local": "Inter PH B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 4",
@@ -50501,7 +50578,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "US Yaiza C"
+   "visitante": "US Yaiza C",
+   "visitante_retirado": 0
   },
   "22094": {
    "arbitro_principal_nombre": null,
@@ -50531,6 +50609,7 @@
    "jornada": 7,
    "liga_id": 186,
    "local": "O. Marítima B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 4",
@@ -50557,7 +50636,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Tahiche B"
+   "visitante": "Tahiche B",
+   "visitante_retirado": 0
   },
   "22095": {
    "escudo_local": "100x100sanbartolome2017.png",
@@ -51278,6 +51358,7 @@
    "jornada": 7,
    "liga_id": 187,
    "local": "Tite B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Lanzarote Grupo 5",
@@ -51304,7 +51385,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Inter PH"
+   "visitante": "Inter PH",
+   "visitante_retirado": 0
   },
   "22115": {
    "arbitro_principal_nombre": null,
@@ -52459,6 +52541,7 @@
    "jornada": 6,
    "liga_id": 188,
    "local": "Villaverde B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 1",
@@ -52485,7 +52568,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Euro Lajares"
+   "visitante": "Euro Lajares",
+   "visitante_retirado": 0
   },
   "22138": {
    "arbitro_principal_nombre": null,
@@ -52571,6 +52655,7 @@
    "jornada": 6,
    "liga_id": 188,
    "local": "CD Corralejo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 1",
@@ -52597,7 +52682,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corralejo B"
+   "visitante": "Corralejo B",
+   "visitante_retirado": 0
   },
   "22140": {
    "arbitro_principal_nombre": null,
@@ -52682,6 +52768,7 @@
    "jornada": 7,
    "liga_id": 188,
    "local": "La Oliva",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 1",
    "pen_local": "",
@@ -52707,7 +52794,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Villaverde B"
+   "visitante": "Villaverde B",
+   "visitante_retirado": 0
   },
   "22142": {
    "campo_gps": "https://maps.app.goo.gl/5Lycnn2PtoSxMbEv8",
@@ -52866,6 +52954,7 @@
    "jornada": 8,
    "liga_id": 188,
    "local": "Inter Fuert.",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 1",
    "pen_local": "",
@@ -52890,7 +52979,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corralejo B"
+   "visitante": "Corralejo B",
+   "visitante_retirado": 0
   },
   "22146": {
    "arbitro_principal_nombre": null,
@@ -52920,6 +53010,7 @@
    "jornada": 8,
    "liga_id": 188,
    "local": "SD Villaverde",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 1",
    "pen_local": "",
@@ -52944,7 +53035,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "35600 Corralejo"
+   "visitante": "35600 Corralejo",
+   "visitante_retirado": 0
   },
   "22147": {
    "escudo_local": "corralejoEscudo.png",
@@ -54252,6 +54344,7 @@
    "jornada": 6,
    "liga_id": 189,
    "local": "CD 35600 C",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 2",
@@ -54278,7 +54371,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atisachi CF"
+   "visitante": "Atisachi CF",
+   "visitante_retirado": 0
   },
   "22176": {
    "arbitro_principal_nombre": null,
@@ -54363,6 +54457,7 @@
    "jornada": 7,
    "liga_id": 189,
    "local": "CD Herbania",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 2",
    "pen_local": "",
@@ -54388,7 +54483,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Unión Tetir B"
+   "visitante": "Unión Tetir B",
+   "visitante_retirado": 0
   },
   "22178": {
    "arbitro_principal_nombre": null,
@@ -54418,6 +54514,7 @@
    "jornada": 7,
    "liga_id": 189,
    "local": "Atisachi CF",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 2",
    "pen_local": "",
@@ -54443,7 +54540,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Balompédica B"
+   "visitante": "Balompédica B",
+   "visitante_retirado": 0
   },
   "22179": {
    "arbitro_principal_nombre": null,
@@ -54690,6 +54788,7 @@
    "jornada": 8,
    "liga_id": 189,
    "local": "CD FuerteKlub",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 2",
    "pen_local": "",
@@ -54714,7 +54813,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atisachi CF"
+   "visitante": "Atisachi CF",
+   "visitante_retirado": 0
   },
   "22184": {
    "escudo_local": "200x200uniontetir.png",
@@ -55149,6 +55249,7 @@
    "jornada": 2,
    "liga_id": 190,
    "local": "CD Tamasite",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
@@ -55175,7 +55276,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Tetir"
+   "visitante": "Unión Tetir",
+   "visitante_retirado": 0
   },
   "22196": {
    "arbitro_principal_nombre": null,
@@ -55838,6 +55940,7 @@
    "jornada": 6,
    "liga_id": 190,
    "local": "Peña Amistad B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
@@ -55864,7 +55967,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Tetir"
+   "visitante": "Unión Tetir",
+   "visitante_retirado": 0
   },
   "22209": {
    "arbitro_principal_nombre": null,
@@ -55894,6 +55998,7 @@
    "jornada": 6,
    "liga_id": 190,
    "local": "Breñamen B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
@@ -55920,7 +56025,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD 35600"
+   "visitante": "CD 35600",
+   "visitante_retirado": 0
   },
   "22210": {
    "arbitro_principal_nombre": null,
@@ -55950,6 +56056,7 @@
    "jornada": 6,
    "liga_id": 190,
    "local": "CD Teguinte",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
@@ -55976,7 +56083,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Herbania B"
+   "visitante": "Herbania B",
+   "visitante_retirado": 0
   },
   "22211": {
    "arbitro_principal_nombre": null,
@@ -56006,6 +56114,7 @@
    "jornada": 6,
    "liga_id": 190,
    "local": "Atisachi CF B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
@@ -56032,7 +56141,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Balompédica"
+   "visitante": "Balompédica",
+   "visitante_retirado": 0
   },
   "22212": {
    "arbitro_principal_nombre": null,
@@ -56117,6 +56227,7 @@
    "jornada": 7,
    "liga_id": 190,
    "local": "CD Tamasite",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
    "pen_local": "",
@@ -56142,7 +56253,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "CD Teguinte"
+   "visitante": "CD Teguinte",
+   "visitante_retirado": 0
   },
   "22214": {
    "arbitro_principal_nombre": null,
@@ -56172,6 +56284,7 @@
    "jornada": 7,
    "liga_id": 190,
    "local": "Herbania B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
    "pen_local": "",
@@ -56197,7 +56310,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Atisachi CF B"
+   "visitante": "Atisachi CF B",
+   "visitante_retirado": 0
   },
   "22215": {
    "campo_gps": "https://goo.gl/maps/Zao2Bz2H5sWuTtAPA",
@@ -56247,6 +56361,7 @@
    "jornada": 8,
    "liga_id": 190,
    "local": "Peña Amistad B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
    "pen_local": "",
@@ -56271,7 +56386,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Balompédica"
+   "visitante": "Balompédica",
+   "visitante_retirado": 0
   },
   "22217": {
    "arbitro_principal_nombre": null,
@@ -56301,6 +56417,7 @@
    "jornada": 8,
    "liga_id": 190,
    "local": "Breñamen B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
    "pen_local": "",
@@ -56325,7 +56442,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Herbania B"
+   "visitante": "Herbania B",
+   "visitante_retirado": 0
   },
   "22218": {
    "arbitro_principal_nombre": null,
@@ -56409,6 +56527,7 @@
    "jornada": 8,
    "liga_id": 190,
    "local": "Atisachi CF B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
    "pen_local": "",
@@ -56433,7 +56552,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Tamasite"
+   "visitante": "CD Tamasite",
+   "visitante_retirado": 0
   },
   "22220": {
    "escudo_local": "100x100balompedicafuev.png",
@@ -57827,6 +57947,7 @@
    "jornada": 6,
    "liga_id": 191,
    "local": "UD Sotavento",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
@@ -57853,7 +57974,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Tarajalejo B"
+   "visitante": "Tarajalejo B",
+   "visitante_retirado": 0
   },
   "22251": {
    "arbitro_principal_nombre": null,
@@ -57883,6 +58005,7 @@
    "jornada": 6,
    "liga_id": 191,
    "local": "Tamasite B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
@@ -57909,7 +58032,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Breñamen"
+   "visitante": "CD Breñamen",
+   "visitante_retirado": 0
   },
   "22252": {
    "arbitro_principal_nombre": null,
@@ -57939,6 +58063,7 @@
    "jornada": 6,
    "liga_id": 191,
    "local": "UD Jandía",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
@@ -57965,7 +58090,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Sotavento B"
+   "visitante": "Sotavento B",
+   "visitante_retirado": 0
   },
   "22253": {
    "arbitro_principal_nombre": null,
@@ -57995,6 +58121,7 @@
    "jornada": 6,
    "liga_id": 191,
    "local": "UD Tarajalejo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
@@ -58021,7 +58148,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Hubara"
+   "visitante": "CD Hubara",
+   "visitante_retirado": 0
   },
   "22254": {
    "arbitro_principal_nombre": null,
@@ -58106,6 +58234,7 @@
    "jornada": 7,
    "liga_id": 191,
    "local": "CD Breñamen",
+   "local_retirado": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58125,7 +58254,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Costa Calma"
+   "visitante": "Costa Calma",
+   "visitante_retirado": 0
   },
   "22256": {
    "arbitro_principal_nombre": null,
@@ -58155,6 +58285,7 @@
    "jornada": 7,
    "liga_id": 191,
    "local": "CD Hubara",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58180,7 +58311,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Tamasite B"
+   "visitante": "Tamasite B",
+   "visitante_retirado": 0
   },
   "22257": {
    "arbitro_principal_nombre": null,
@@ -58210,6 +58342,7 @@
    "jornada": 7,
    "liga_id": 191,
    "local": "Tarajalejo B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58235,7 +58368,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "Sotavento B"
+   "visitante": "Sotavento B",
+   "visitante_retirado": 0
   },
   "22258": {
    "arbitro_principal_nombre": null,
@@ -58265,6 +58399,7 @@
    "jornada": 7,
    "liga_id": 191,
    "local": "La Lajita",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58290,7 +58425,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "UD Jandía"
+   "visitante": "UD Jandía",
+   "visitante_retirado": 0
   },
   "22259": {
    "arbitro_principal_nombre": null,
@@ -58384,6 +58520,7 @@
    "jornada": 8,
    "liga_id": 191,
    "local": "UD Jandía",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58408,7 +58545,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Breñamen"
+   "visitante": "CD Breñamen",
+   "visitante_retirado": 0
   },
   "22262": {
    "arbitro_principal_nombre": null,
@@ -58438,6 +58576,7 @@
    "jornada": 8,
    "liga_id": 191,
    "local": "Sotavento B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 4",
    "pen_local": "",
@@ -58462,7 +58601,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "La Lajita"
+   "visitante": "La Lajita",
+   "visitante_retirado": 0
   },
   "22263": {
    "arbitro_principal_nombre": null,
@@ -64800,6 +64940,7 @@
    "jornada": 1,
    "liga_id": 226,
    "local": "Acodetti CF",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
@@ -64820,7 +64961,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Maspa Training B"
+   "visitante": "Maspa Training B",
+   "visitante_retirado": 0
   },
   "25872": {
    "arbitro_principal_nombre": null,
@@ -64850,6 +64992,7 @@
    "jornada": 1,
    "liga_id": 226,
    "local": "UD Atalaya",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
@@ -64869,7 +65012,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arucas CF"
+   "visitante": "Arucas CF",
+   "visitante_retirado": 0
   },
   "25873": {
    "arbitro_principal_nombre": null,
@@ -64899,6 +65043,7 @@
    "jornada": 1,
    "liga_id": 226,
    "local": "CD Veteranos",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
@@ -64919,7 +65064,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Huracán C"
+   "visitante": "Huracán C",
+   "visitante_retirado": 0
   },
   "25874": {
    "arbitro_principal_nombre": null,
@@ -64949,6 +65095,7 @@
    "jornada": 1,
    "liga_id": 226,
    "local": "Huracán B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
@@ -64969,7 +65116,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corazón Mª"
+   "visitante": "Corazón Mª",
+   "visitante_retirado": 0
   },
   "25875": {
    "arbitro_principal_nombre": null,
@@ -65048,6 +65196,7 @@
    "jornada": 2,
    "liga_id": 226,
    "local": "Huracán C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
    "pen_local": "",
@@ -65067,7 +65216,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Acodetti CF"
+   "visitante": "Acodetti CF",
+   "visitante_retirado": 0
   },
   "25877": {
    "arbitro_principal_nombre": null,
@@ -65097,6 +65247,7 @@
    "jornada": 2,
    "liga_id": 226,
    "local": "Corazón Mª",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
    "pen_local": "",
@@ -65116,7 +65267,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Firgas"
+   "visitante": "CD Firgas",
+   "visitante_retirado": 0
   },
   "25878": {
    "arbitro_principal_nombre": null,
@@ -65146,6 +65298,7 @@
    "jornada": 2,
    "liga_id": 226,
    "local": "Arucas CF",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
    "pen_local": "",
@@ -65165,7 +65318,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Huracán B"
+   "visitante": "Huracán B",
+   "visitante_retirado": 0
   },
   "25879": {
    "arbitro_principal_nombre": null,
@@ -65195,6 +65349,7 @@
    "jornada": 2,
    "liga_id": 226,
    "local": "Maspa Training B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
    "pen_local": "",
@@ -65214,7 +65369,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Tamaraceite"
+   "visitante": "Tamaraceite",
+   "visitante_retirado": 0
   },
   "25880": {
    "campo_gps": "https://goo.gl/maps/ZjKpiRpJTu3h6kYdA",
@@ -67184,6 +67340,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "Arucas C",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67204,7 +67361,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Carrizal"
+   "visitante": "Unión Carrizal",
+   "visitante_retirado": 0
   },
   "26002": {
    "arbitro_principal_nombre": null,
@@ -67234,6 +67392,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "Maspa Training",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67254,7 +67413,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Palmas"
+   "visitante": "Las Palmas",
+   "visitante_retirado": 0
   },
   "26003": {
    "arbitro_principal_nombre": null,
@@ -67284,6 +67444,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "CD Doramas",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67304,7 +67465,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Pedro"
+   "visitante": "San Pedro",
+   "visitante_retirado": 0
   },
   "26004": {
    "arbitro_principal_nombre": null,
@@ -67334,6 +67496,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "UD Telde",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67354,7 +67517,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Gran Canaria"
+   "visitante": "Gran Canaria",
+   "visitante_retirado": 0
   },
   "26005": {
    "arbitro_principal_nombre": null,
@@ -67384,6 +67548,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "La Garita",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67404,7 +67569,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Maspalomas"
+   "visitante": "CD Maspalomas",
+   "visitante_retirado": 0
   },
   "26006": {
    "arbitro_principal_nombre": null,
@@ -67434,6 +67600,7 @@
    "jornada": 1,
    "liga_id": 227,
    "local": "AD Huracán",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
@@ -67454,7 +67621,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Vecindario"
+   "visitante": "Vecindario",
+   "visitante_retirado": 0
   },
   "26007": {
    "arbitro_principal_nombre": null,
@@ -67582,6 +67750,7 @@
    "jornada": 2,
    "liga_id": 227,
    "local": "San Pedro",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
    "pen_local": "",
@@ -67601,7 +67770,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Maspa Training"
+   "visitante": "Maspa Training",
+   "visitante_retirado": 0
   },
   "26010": {
    "arbitro_principal_nombre": null,
@@ -67631,6 +67801,7 @@
    "jornada": 2,
    "liga_id": 227,
    "local": "Vecindario",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
    "pen_local": "",
@@ -67650,7 +67821,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "La Garita"
+   "visitante": "La Garita",
+   "visitante_retirado": 0
   },
   "26011": {
    "arbitro_principal_nombre": null,
@@ -67680,6 +67852,7 @@
    "jornada": 2,
    "liga_id": 227,
    "local": "CD Maspalomas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
    "pen_local": "",
@@ -67699,7 +67872,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arucas C"
+   "visitante": "Arucas C",
+   "visitante_retirado": 0
   },
   "26012": {
    "arbitro_principal_nombre": null,
@@ -67729,6 +67903,7 @@
    "jornada": 2,
    "liga_id": 227,
    "local": "Las Palmas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 2",
    "pen_local": "",
@@ -67748,7 +67923,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "AD Huracán"
+   "visitante": "AD Huracán",
+   "visitante_retirado": 0
   },
   "26013": {
    "escudo_local": "100x100carrizal.png",
@@ -69698,6 +69874,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "San Mateo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69718,7 +69895,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Simusetti CF"
+   "visitante": "Simusetti CF",
+   "visitante_retirado": 0
   },
   "26134": {
    "arbitro_principal_nombre": null,
@@ -69748,6 +69926,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "Roque Amagro",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69768,7 +69947,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Veteranos B"
+   "visitante": "Veteranos B",
+   "visitante_retirado": 0
   },
   "26135": {
    "arbitro_principal_nombre": null,
@@ -69798,6 +69978,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "L. Torres/EUDLP",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69818,7 +69999,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Guiniguada"
+   "visitante": "CD Guiniguada",
+   "visitante_retirado": 0
   },
   "26136": {
    "arbitro_principal_nombre": null,
@@ -69848,6 +70030,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "Unión Viera B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69867,7 +70050,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Barrial"
+   "visitante": "UD Barrial",
+   "visitante_retirado": 0
   },
   "26137": {
    "arbitro_principal_nombre": null,
@@ -69897,6 +70081,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "Acodetti B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69916,7 +70101,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Carnevali"
+   "visitante": "CD Carnevali",
+   "visitante_retirado": 0
   },
   "26138": {
    "arbitro_principal_nombre": null,
@@ -69946,6 +70132,7 @@
    "jornada": 1,
    "liga_id": 228,
    "local": "Villa SB",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
@@ -69966,7 +70153,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Batán"
+   "visitante": "CD Batán",
+   "visitante_retirado": 0
   },
   "26139": {
    "arbitro_principal_nombre": null,
@@ -70045,6 +70233,7 @@
    "jornada": 2,
    "liga_id": 228,
    "local": "CD Guiniguada",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
    "pen_local": "",
@@ -70064,7 +70253,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Acodetti B"
+   "visitante": "Acodetti B",
+   "visitante_retirado": 0
   },
   "26141": {
    "campo_gps": "https://maps.app.goo.gl/JntSPeJMUkWg3V8s5",
@@ -70134,6 +70324,7 @@
    "jornada": 2,
    "liga_id": 228,
    "local": "Simusetti CF",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
    "pen_local": "",
@@ -70153,7 +70344,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "L. Torres/EUDLP"
+   "visitante": "L. Torres/EUDLP",
+   "visitante_retirado": 0
   },
   "26144": {
    "arbitro_principal_nombre": null,
@@ -70183,6 +70375,7 @@
    "jornada": 2,
    "liga_id": 228,
    "local": "Veteranos B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 1",
    "pen_local": "",
@@ -70202,7 +70395,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Mateo"
+   "visitante": "San Mateo",
+   "visitante_retirado": 0
   },
   "26145": {
    "escudo_local": "200x200udbarrial.png",
@@ -72200,6 +72394,7 @@
    "jornada": 1,
    "liga_id": 229,
    "local": "San Juan",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
@@ -72220,7 +72415,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Balos"
+   "visitante": "UD Balos",
+   "visitante_retirado": 0
   },
   "26267": {
    "arbitro_principal_nombre": null,
@@ -72250,6 +72446,7 @@
    "jornada": 1,
    "liga_id": 229,
    "local": "CD Arinaga",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
@@ -72270,7 +72467,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Calero"
+   "visitante": "CD Calero",
+   "visitante_retirado": 0
   },
   "26268": {
    "arbitro_principal_nombre": null,
@@ -72300,6 +72498,7 @@
    "jornada": 1,
    "liga_id": 229,
    "local": "San Fernando",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
@@ -72320,7 +72519,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Longueras"
+   "visitante": "Las Longueras",
+   "visitante_retirado": 0
   },
   "26269": {
    "arbitro_principal_nombre": null,
@@ -72350,6 +72550,7 @@
    "jornada": 1,
    "liga_id": 229,
    "local": "La Garita B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
@@ -72370,7 +72571,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Vecindario C"
+   "visitante": "Vecindario C",
+   "visitante_retirado": 0
   },
   "26270": {
    "arbitro_principal_nombre": null,
@@ -72400,6 +72602,7 @@
    "jornada": 1,
    "liga_id": 229,
    "local": "Unión Carrizal",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
@@ -72420,7 +72623,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Real Sporting"
+   "visitante": "Real Sporting",
+   "visitante_retirado": 0
   },
   "26271": {
    "arbitro_principal_nombre": null,
@@ -72499,6 +72703,7 @@
    "jornada": 2,
    "liga_id": 229,
    "local": "CD Calero",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
    "pen_local": "",
@@ -72518,7 +72723,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Juan"
+   "visitante": "San Juan",
+   "visitante_retirado": 0
   },
   "26273": {
    "campo_gps": "https://goo.gl/maps/EDkgJ3583ptEtk2D7",
@@ -72568,6 +72774,7 @@
    "jornada": 2,
    "liga_id": 229,
    "local": "Vecindario C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
    "pen_local": "",
@@ -72587,7 +72794,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Ingenio B"
+   "visitante": "Ingenio B",
+   "visitante_retirado": 0
   },
   "26275": {
    "arbitro_principal_nombre": null,
@@ -72617,6 +72825,7 @@
    "jornada": 2,
    "liga_id": 229,
    "local": "Real Sporting",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
    "pen_local": "",
@@ -72636,7 +72845,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "La Garita B"
+   "visitante": "La Garita B",
+   "visitante_retirado": 0
   },
   "26276": {
    "arbitro_principal_nombre": null,
@@ -72666,6 +72876,7 @@
    "jornada": 2,
    "liga_id": 229,
    "local": "UD Balos",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-B Grupo 2",
    "pen_local": "",
@@ -72685,7 +72896,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Carrizal"
+   "visitante": "Unión Carrizal",
+   "visitante_retirado": 0
   },
   "26277": {
    "escudo_local": "100x100ingenio.png",
@@ -74731,6 +74943,7 @@
    "jornada": 1,
    "liga_id": 230,
    "local": "Arguineguín B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
@@ -74751,7 +74964,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Guayarmina"
+   "visitante": "Guayarmina",
+   "visitante_retirado": 0
   },
   "26400": {
    "arbitro_principal_nombre": null,
@@ -74781,6 +74995,7 @@
    "jornada": 1,
    "liga_id": 230,
    "local": "Atl. Bachicán LM",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
@@ -74801,7 +75016,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Tamaraceite B"
+   "visitante": "Tamaraceite B",
+   "visitante_retirado": 0
   },
   "26401": {
    "arbitro_principal_nombre": null,
@@ -74831,6 +75047,7 @@
    "jornada": 1,
    "liga_id": 230,
    "local": "LM Huracán",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
@@ -74851,7 +75068,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Maspalomas C"
+   "visitante": "Maspalomas C",
+   "visitante_retirado": 0
   },
   "26402": {
    "arbitro_principal_nombre": null,
@@ -74978,6 +75196,7 @@
    "jornada": 2,
    "liga_id": 230,
    "local": "Guayarmina",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
    "pen_local": "",
@@ -74997,7 +75216,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Moya"
+   "visitante": "UD Moya",
+   "visitante_retirado": 0
   },
   "26405": {
    "arbitro_principal_nombre": null,
@@ -75027,6 +75247,7 @@
    "jornada": 2,
    "liga_id": 230,
    "local": "Atl. Angostura",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
    "pen_local": "",
@@ -75046,7 +75267,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arguineguín B"
+   "visitante": "Arguineguín B",
+   "visitante_retirado": 0
   },
   "26406": {
    "arbitro_principal_nombre": null,
@@ -75076,6 +75298,7 @@
    "jornada": 2,
    "liga_id": 230,
    "local": "Tamaraceite B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
    "pen_local": "",
@@ -75095,7 +75318,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Viera"
+   "visitante": "Unión Viera",
+   "visitante_retirado": 0
   },
   "26407": {
    "arbitro_principal_nombre": null,
@@ -75125,6 +75349,7 @@
    "jornada": 2,
    "liga_id": 230,
    "local": "Maspalomas C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
    "pen_local": "",
@@ -75144,7 +75369,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Costa Ayala B"
+   "visitante": "Costa Ayala B",
+   "visitante_retirado": 0
   },
   "26408": {
    "arbitro_principal_nombre": null,
@@ -75174,6 +75400,7 @@
    "jornada": 2,
    "liga_id": 230,
    "local": "CD Glaucus",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 1",
    "pen_local": "",
@@ -75193,7 +75420,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "LM Huracán"
+   "visitante": "LM Huracán",
+   "visitante_retirado": 0
   },
   "26409": {
    "escudo_local": "100x100costayala.png",
@@ -77239,6 +77467,7 @@
    "jornada": 1,
    "liga_id": 231,
    "local": "Telde B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
@@ -77259,7 +77488,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Ojos de Garza"
+   "visitante": "Ojos de Garza",
+   "visitante_retirado": 0
   },
   "26532": {
    "arbitro_principal_nombre": null,
@@ -77289,6 +77519,7 @@
    "jornada": 1,
    "liga_id": 231,
    "local": "Guiniguada B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
@@ -77309,7 +77540,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Valsequillo"
+   "visitante": "Valsequillo",
+   "visitante_retirado": 0
   },
   "26533": {
    "arbitro_principal_nombre": null,
@@ -77339,6 +77571,7 @@
    "jornada": 1,
    "liga_id": 231,
    "local": "RC Victoria",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
@@ -77359,7 +77592,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arguineguín"
+   "visitante": "Arguineguín",
+   "visitante_retirado": 0
   },
   "26534": {
    "arbitro_principal_nombre": null,
@@ -77389,6 +77623,7 @@
    "jornada": 1,
    "liga_id": 231,
    "local": "Lomo Blanco",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
@@ -77409,7 +77644,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Unión Viera C"
+   "visitante": "Unión Viera C",
+   "visitante_retirado": 0
   },
   "26535": {
    "arbitro_principal_nombre": null,
@@ -77586,6 +77822,7 @@
    "jornada": 2,
    "liga_id": 231,
    "local": "CD Cerruda",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
    "pen_local": "",
@@ -77605,7 +77842,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "RC Victoria"
+   "visitante": "RC Victoria",
+   "visitante_retirado": 0
   },
   "26539": {
    "arbitro_principal_nombre": null,
@@ -77635,6 +77873,7 @@
    "jornada": 2,
    "liga_id": 231,
    "local": "Unión Viera C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
    "pen_local": "",
@@ -77654,7 +77893,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Telde B"
+   "visitante": "Telde B",
+   "visitante_retirado": 0
   },
   "26540": {
    "arbitro_principal_nombre": null,
@@ -77684,6 +77924,7 @@
    "jornada": 2,
    "liga_id": 231,
    "local": "Maspalomas B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-C Grupo 2",
    "pen_local": "",
@@ -77703,7 +77944,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Agüimes CF"
+   "visitante": "Agüimes CF",
+   "visitante_retirado": 0
   },
   "26541": {
    "escudo_local": "100x100aguimes.png",
@@ -79701,6 +79943,7 @@
    "jornada": 1,
    "liga_id": 236,
    "local": "Victoria B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
@@ -79720,7 +79963,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Angostura B"
+   "visitante": "Atl. Angostura B",
+   "visitante_retirado": 0
   },
   "26795": {
    "arbitro_principal_nombre": null,
@@ -79750,6 +79994,7 @@
    "jornada": 1,
    "liga_id": 236,
    "local": "Corazón Mª B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
@@ -79770,7 +80015,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Cerruda C"
+   "visitante": "Cerruda C",
+   "visitante_retirado": 0
   },
   "26796": {
    "arbitro_principal_nombre": null,
@@ -79800,6 +80046,7 @@
    "jornada": 1,
    "liga_id": 236,
    "local": "Atl. Isleta B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
@@ -79820,7 +80067,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arucas B"
+   "visitante": "Arucas B",
+   "visitante_retirado": 0
   },
   "26797": {
    "arbitro_principal_nombre": null,
@@ -79850,6 +80098,7 @@
    "jornada": 1,
    "liga_id": 236,
    "local": "Veteranos C",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
@@ -79870,7 +80119,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Heidelberg"
+   "visitante": "Heidelberg",
+   "visitante_retirado": 0
   },
   "26798": {
    "arbitro_principal_nombre": null,
@@ -79900,6 +80150,7 @@
    "jornada": 1,
    "liga_id": 236,
    "local": "Villa SB B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
@@ -79919,7 +80170,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Teror"
+   "visitante": "UD Teror",
+   "visitante_retirado": 0
   },
   "26799": {
    "arbitro_principal_nombre": null,
@@ -79949,6 +80201,7 @@
    "jornada": 2,
    "liga_id": 236,
    "local": "Heidelberg",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
    "pen_local": "",
@@ -79968,7 +80221,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Isidro"
+   "visitante": "San Isidro",
+   "visitante_retirado": 0
   },
   "26800": {
    "arbitro_principal_nombre": null,
@@ -80047,6 +80301,7 @@
    "jornada": 2,
    "liga_id": 236,
    "local": "Inter/Pilar",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
    "pen_local": "",
@@ -80066,7 +80321,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Victoria B"
+   "visitante": "Victoria B",
+   "visitante_retirado": 0
   },
   "26802": {
    "arbitro_principal_nombre": null,
@@ -80096,6 +80352,7 @@
    "jornada": 2,
    "liga_id": 236,
    "local": "Cerruda C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
    "pen_local": "",
@@ -80115,7 +80372,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Veteranos C"
+   "visitante": "Veteranos C",
+   "visitante_retirado": 0
   },
   "26803": {
    "arbitro_principal_nombre": null,
@@ -80145,6 +80403,7 @@
    "jornada": 2,
    "liga_id": 236,
    "local": "Arucas B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 1",
    "pen_local": "",
@@ -80164,7 +80423,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corazón Mª B"
+   "visitante": "Corazón Mª B",
+   "visitante_retirado": 0
   },
   "26804": {
    "campo_gps": "https://maps.app.goo.gl/ijbNHkoXCC91cZuq5",
@@ -82182,6 +82442,7 @@
    "jornada": 1,
    "liga_id": 237,
    "local": "Las Huesas B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
@@ -82202,7 +82463,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Miguel León"
+   "visitante": "Miguel León",
+   "visitante_retirado": 0
   },
   "26927": {
    "arbitro_principal_nombre": null,
@@ -82232,6 +82494,7 @@
    "jornada": 1,
    "liga_id": 237,
    "local": "CF Mogán",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
@@ -82252,7 +82515,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corazón Mª D"
+   "visitante": "Corazón Mª D",
+   "visitante_retirado": 0
   },
   "26928": {
    "arbitro_principal_nombre": null,
@@ -82282,6 +82546,7 @@
    "jornada": 1,
    "liga_id": 237,
    "local": "Gran Canaria B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
@@ -82302,7 +82567,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Casa Pastores"
+   "visitante": "Casa Pastores",
+   "visitante_retirado": 0
   },
   "26929": {
    "arbitro_principal_nombre": null,
@@ -82332,6 +82598,7 @@
    "jornada": 1,
    "liga_id": 237,
    "local": "Cerruda B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
@@ -82352,7 +82619,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Futboltec"
+   "visitante": "CD Futboltec",
+   "visitante_retirado": 0
   },
   "26930": {
    "arbitro_principal_nombre": null,
@@ -82382,6 +82650,7 @@
    "jornada": 1,
    "liga_id": 237,
    "local": "Calero B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
@@ -82402,7 +82671,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Doramas B"
+   "visitante": "Doramas B",
+   "visitante_retirado": 0
   },
   "26931": {
    "arbitro_principal_nombre": null,
@@ -82481,6 +82751,7 @@
    "jornada": 2,
    "liga_id": 237,
    "local": "Casa Pastores",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
    "pen_local": "",
@@ -82500,7 +82771,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Universitario"
+   "visitante": "Universitario",
+   "visitante_retirado": 0
   },
   "26933": {
    "arbitro_principal_nombre": null,
@@ -82530,6 +82802,7 @@
    "jornada": 2,
    "liga_id": 237,
    "local": "Miguel León",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
    "pen_local": "",
@@ -82549,7 +82822,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Gran Canaria B"
+   "visitante": "Gran Canaria B",
+   "visitante_retirado": 0
   },
   "26934": {
    "arbitro_principal_nombre": null,
@@ -82579,6 +82853,7 @@
    "jornada": 2,
    "liga_id": 237,
    "local": "Corazón Mª D",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
    "pen_local": "",
@@ -82598,7 +82873,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Huesas B"
+   "visitante": "Las Huesas B",
+   "visitante_retirado": 0
   },
   "26935": {
    "arbitro_principal_nombre": null,
@@ -82628,6 +82904,7 @@
    "jornada": 2,
    "liga_id": 237,
    "local": "CD Futboltec",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
    "pen_local": "",
@@ -82647,7 +82924,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CF Mogán"
+   "visitante": "CF Mogán",
+   "visitante_retirado": 0
   },
   "26936": {
    "arbitro_principal_nombre": null,
@@ -82677,6 +82955,7 @@
    "jornada": 2,
    "liga_id": 237,
    "local": "Arguineguín C",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-D Grupo 2",
    "pen_local": "",
@@ -82696,7 +82975,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Calero B"
+   "visitante": "Calero B",
+   "visitante_retirado": 0
   },
   "26937": {
    "escudo_local": "100x100universitario.png",
@@ -84694,6 +84974,7 @@
    "jornada": 1,
    "liga_id": 233,
    "local": "Atl. Isleta",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
@@ -84714,7 +84995,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Nicolás"
+   "visitante": "San Nicolás",
+   "visitante_retirado": 0
   },
   "27059": {
    "arbitro_principal_nombre": null,
@@ -84744,6 +85026,7 @@
    "jornada": 1,
    "liga_id": 233,
    "local": "Carnevali B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
@@ -84763,7 +85046,8 @@
    "tecnico_local": "",
    "tecnico_visitante": "",
    "total_comentarios": 0,
-   "visitante": "CD Goleta"
+   "visitante": "CD Goleta",
+   "visitante_retirado": 0
   },
   "27060": {
    "arbitro_principal_nombre": null,
@@ -84793,6 +85077,7 @@
    "jornada": 1,
    "liga_id": 233,
    "local": "Atl. Bachicán LM B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
@@ -84812,7 +85097,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "San Lázaro"
+   "visitante": "San Lázaro",
+   "visitante_retirado": 0
   },
   "27061": {
    "arbitro_principal_nombre": null,
@@ -84842,6 +85128,7 @@
    "jornada": 1,
    "liga_id": 233,
    "local": "San Antonio",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
@@ -84861,7 +85148,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Siete Palmas"
+   "visitante": "Siete Palmas",
+   "visitante_retirado": 0
   },
   "27062": {
    "arbitro_principal_nombre": null,
@@ -84940,6 +85228,7 @@
    "jornada": 2,
    "liga_id": 233,
    "local": "Costa Ayala",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
    "pen_local": "",
@@ -84958,7 +85247,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Isleta"
+   "visitante": "Atl. Isleta",
+   "visitante_retirado": 0
   },
   "27064": {
    "arbitro_principal_nombre": null,
@@ -84988,6 +85278,7 @@
    "jornada": 2,
    "liga_id": 233,
    "local": "Atalaya B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
    "pen_local": "",
@@ -85007,7 +85298,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Bachicán LM B"
+   "visitante": "Atl. Bachicán LM B",
+   "visitante_retirado": 0
   },
   "27065": {
    "arbitro_principal_nombre": null,
@@ -85037,6 +85329,7 @@
    "jornada": 2,
    "liga_id": 233,
    "local": "San Nicolás",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 1",
    "pen_local": "",
@@ -85056,7 +85349,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Sardina CF"
+   "visitante": "Sardina CF",
+   "visitante_retirado": 0
   },
   "27066": {
    "campo_gps": "https://maps.app.goo.gl/nzFGGBYQvGLTmfez8",
@@ -86754,6 +87048,7 @@
    "jornada": 1,
    "liga_id": 234,
    "local": "Pedro Hidalgo",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
@@ -86774,7 +87069,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Rosas"
+   "visitante": "Las Rosas",
+   "visitante_retirado": 0
   },
   "27169": {
    "arbitro_principal_nombre": null,
@@ -86804,6 +87100,7 @@
    "jornada": 1,
    "liga_id": 234,
    "local": "UD Jinámar",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
@@ -86823,7 +87120,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "CD Tablero"
+   "visitante": "CD Tablero",
+   "visitante_retirado": 0
   },
   "27170": {
    "arbitro_principal_nombre": null,
@@ -86853,6 +87151,7 @@
    "jornada": 1,
    "liga_id": 234,
    "local": "San Pedro B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
@@ -86873,7 +87172,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Arinaga B"
+   "visitante": "Arinaga B",
+   "visitante_retirado": 0
   },
   "27171": {
    "arbitro_principal_nombre": null,
@@ -86903,6 +87203,7 @@
    "jornada": 1,
    "liga_id": 234,
    "local": "San Fernando B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
@@ -86922,7 +87223,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Playa del Hombre"
+   "visitante": "Playa del Hombre",
+   "visitante_retirado": 0
   },
   "27172": {
    "arbitro_principal_nombre": null,
@@ -86952,6 +87254,7 @@
    "jornada": 1,
    "liga_id": 234,
    "local": "Real Sportin B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
@@ -86972,7 +87275,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Las Huesas"
+   "visitante": "Las Huesas",
+   "visitante_retirado": 0
   },
   "27173": {
    "arbitro_principal_nombre": null,
@@ -87100,6 +87404,7 @@
    "jornada": 2,
    "liga_id": 234,
    "local": "Las Huesas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
    "pen_local": "",
@@ -87119,7 +87424,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Atl. Marzasport"
+   "visitante": "Atl. Marzasport",
+   "visitante_retirado": 0
   },
   "27176": {
    "arbitro_principal_nombre": null,
@@ -87149,6 +87455,7 @@
    "jornada": 2,
    "liga_id": 234,
    "local": "CD Tablero",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
    "pen_local": "",
@@ -87168,7 +87475,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Pedro Hidalgo"
+   "visitante": "Pedro Hidalgo",
+   "visitante_retirado": 0
   },
   "27177": {
    "campo_gps": "https://goo.gl/maps/HnuQiSsKUwdPGrxA8",
@@ -87218,6 +87526,7 @@
    "jornada": 2,
    "liga_id": 234,
    "local": "Las Rosas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-E Grupo 2",
    "pen_local": "",
@@ -87237,7 +87546,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Real Sportin B"
+   "visitante": "Real Sportin B",
+   "visitante_retirado": 0
   },
   "27179": {
    "escudo_local": "100x100Marzasport2017.png",
@@ -89235,6 +89545,7 @@
    "jornada": 1,
    "liga_id": 235,
    "local": "Corazón Mª C",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
@@ -89255,7 +89566,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Guía"
+   "visitante": "UD Guía",
+   "visitante_retirado": 0
   },
   "27301": {
    "arbitro_principal_nombre": null,
@@ -89285,6 +89597,7 @@
    "jornada": 1,
    "liga_id": 235,
    "local": "Vecindario B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
@@ -89304,7 +89617,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "UD Piletas"
+   "visitante": "UD Piletas",
+   "visitante_retirado": 0
   },
   "27302": {
    "arbitro_principal_nombre": null,
@@ -89334,6 +89648,7 @@
    "jornada": 1,
    "liga_id": 235,
    "local": "Las Majoreras",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
@@ -89354,7 +89669,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Valsequillo B"
+   "visitante": "Valsequillo B",
+   "visitante_retirado": 0
   },
   "27303": {
    "arbitro_principal_nombre": null,
@@ -89384,6 +89700,7 @@
    "jornada": 1,
    "liga_id": 235,
    "local": "Puertos LP B",
+   "local_retirado": 0,
    "minutos_jugados": 0,
    "motivo_aplazado": "",
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
@@ -89404,7 +89721,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Castillo CF"
+   "visitante": "Castillo CF",
+   "visitante_retirado": 0
   },
   "27304": {
    "arbitro_principal_nombre": null,
@@ -89622,6 +89940,7 @@
    "jornada": 2,
    "liga_id": 235,
    "local": "Valsequillo B",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
    "pen_local": "",
@@ -89641,7 +89960,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Los Vélez"
+   "visitante": "Los Vélez",
+   "visitante_retirado": 0
   },
   "27309": {
    "arbitro_principal_nombre": null,
@@ -89671,6 +89991,7 @@
    "jornada": 2,
    "liga_id": 235,
    "local": "UD Piletas",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-F Grupo 1",
    "pen_local": "",
@@ -89690,7 +90011,8 @@
    "tecnico_local": null,
    "tecnico_visitante": null,
    "total_comentarios": 0,
-   "visitante": "Corazón Mª C"
+   "visitante": "Corazón Mª C",
+   "visitante_retirado": 0
   },
   "27310": {
    "campo_gps": "https://maps.app.goo.gl/H7ZznwKDRmWNmhHz5",

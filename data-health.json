@@ -504,18 +504,18 @@
     }
   ],
   "run": {
-    "pass": 1993,
+    "pass": 1994,
     "groups": 69,
     "refreshed": 0,
     "priority": [
-      "PG2",
-      "AL20"
+      "PG2"
     ],
     "hot": {
       "PG2": "resultado"
     },
     "fresh": [],
     "resting": [
+      "FF1",
       "FF2",
       "FF3",
       "FF4",
@@ -530,20 +530,19 @@
       "FF16",
       "FF17",
       "FF18",
-      "FF20",
+      "FF19",
       "FF21",
       "FF22",
       "FF23",
       "FF24",
       "AL1",
       "AL2",
-      "AL3",
       "AL4",
       "AL5",
+      "AL6",
       "AL7",
       "AL8",
       "AL9",
-      "AL10",
       "AL12",
       "AL13",
       "AL14",
@@ -552,11 +551,11 @@
       "AL17",
       "AL18",
       "AL19",
+      "AL20",
       "AL21",
       "AL22",
       "AL23",
       "AL24",
-      "AL25",
       "AL26",
       "AL27",
       "AL28",
@@ -565,27 +564,27 @@
       "AL32"
     ],
     "deferred": [
-      "AL20",
-      "FF1",
       "FF13",
-      "FF19",
-      "AL6",
-      "FV14",
-      "AL31",
-      "FV12",
-      "AL11",
-      "PG3",
-      "FV13",
-      "LZ3",
-      "LZ1",
+      "FF20",
+      "AL3",
+      "AL10",
+      "AL25",
       "PG4",
+      "LZ3",
+      "AL11",
+      "LZ1",
+      "AL31",
       "LZ2",
       "LZ5",
       "LZ4",
+      "PG1",
       "FF10",
       "FV11",
-      "PG1",
-      "FF6"
+      "FF6",
+      "PG3",
+      "FV13",
+      "FV14",
+      "FV12"
     ],
     "unserved": [
       "PG2"
@@ -600,9 +599,9 @@
       0
     ]
   },
-  "checkedAt": "2026-12-13T11:12:02+00:00",
+  "checkedAt": "2026-12-13T12:07:14+00:00",
   "lastDataChange": "2026-12-13",
-  "dataVersion": "20261213c",
+  "dataVersion": "20261213d",
   "summary": {
     "ok": 69,
     "rejected": 0,

@@ -504,23 +504,23 @@
     }
   ],
   "run": {
-    "pass": 2040,
+    "pass": 2043,
     "groups": 69,
-    "refreshed": 20,
+    "refreshed": 0,
     "priority": [
       "PG2"
     ],
     "fresh": [],
     "resting": [
       "FF1",
-      "FF2",
       "FF3",
       "FF4",
       "FF5",
+      "FF7",
       "FF8",
-      "FF9",
       "FF11",
       "FF12",
+      "FF14",
       "FF15",
       "FF16",
       "FF17",
@@ -543,7 +543,6 @@
       "AL10",
       "AL12",
       "AL13",
-      "AL14",
       "AL15",
       "AL16",
       "AL17",
@@ -562,24 +561,44 @@
       "AL30",
       "AL32"
     ],
-    "deferred": [],
-    "unserved": [],
-    "extrasDeferred": [
-      "FF13"
+    "deferred": [
+      "FF2",
+      "FF9",
+      "FF13",
+      "AL14",
+      "AL11",
+      "LZ4",
+      "AL31",
+      "LZ5",
+      "FV11",
+      "FF6",
+      "FF10",
+      "PG1",
+      "FV14",
+      "FV12",
+      "FV13",
+      "PG3",
+      "LZ3",
+      "LZ1",
+      "LZ2",
+      "PG4"
     ],
-    "seconds": 730,
-    "pages": 105,
-    "extras": [
-      "competiciones",
-      "directorio"
+    "unserved": [
+      "PG2"
     ],
-    "calendarShows": {
-      "other": 13
-    }
+    "extrasDeferred": [],
+    "seconds": 783,
+    "pages": 11,
+    "blocked": true,
+    "pauses": 1,
+    "resumed": 0,
+    "brakeAfter": [
+      0
+    ]
   },
-  "checkedAt": "2026-12-16T14:41:30+00:00",
+  "checkedAt": "2026-12-16T20:28:13+00:00",
   "lastDataChange": "2026-12-16",
-  "dataVersion": "20261216d",
+  "dataVersion": "20261216e",
   "summary": {
     "ok": 69,
     "rejected": 0,

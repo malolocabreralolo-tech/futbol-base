@@ -51,17 +51,17 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-16T14:41:02",
-  "2026-11-29": "2026-12-16T14:41:02",
+  "2026-11-28": "2026-12-16T20:27:46",
+  "2026-11-29": "2026-12-16T20:27:46",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-16T14:41:02",
+  "2026-12-05": "2026-12-16T20:27:46",
   "2026-12-06": "2026-12-13T01:41:51",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-16T14:41:02",
+  "2026-12-12": "2026-12-16T20:27:46",
   "2026-12-13": "2026-12-14T03:37:24",
-  "2026-12-16": "2026-12-16T14:41:02"
+  "2026-12-16": "2026-12-16T20:27:46"
  },
  "ligas": {
   "121": {
@@ -31031,20 +31031,60 @@
    "visitante": "Arucas CF"
   },
   "19083": {
+   "arbitro_principal_nombre": null,
+   "asistente1_nombre": null,
+   "asistente2_nombre": null,
+   "campo_gps": "https://maps.app.goo.gl/AMuxUzLRX6MQ22KM8",
+   "campo_latitud": null,
+   "campo_longitud": null,
+   "club_padre_local": "CD Cardones",
+   "club_padre_visitante": "UD Barrial",
    "escudo_local": "100x100cardones.png",
    "escudo_visitante": "200x200udbarrial.png",
-   "estadio": null,
-   "estado": "no_iniciado",
-   "fecha_programada": "2026-12-19 10:30:00",
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "estadio": "Domingo Castro",
+   "estado": "finalizado",
+   "fase_eliminatoria": "",
+   "fecha_programada": "2026-12-16 17:30:00",
+   "goleadores_local": null,
+   "goleadores_visitante": null,
+   "goles_ida_local": 0,
+   "goles_ida_visitante": 0,
+   "goles_local": 1,
+   "goles_visitante": 6,
+   "hora_inicio": null,
    "id": 19083,
+   "id_local": 1341,
+   "id_visitante": 1330,
    "jornada": 9,
    "liga_id": 146,
    "local": "CD Cardones",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Prebenjamín Gran Canaria Grupo 1",
-   "visitante": "UD Barrial"
+   "pen_local": "",
+   "pen_visit": "",
+   "penaltis_local": "",
+   "penaltis_visitante": "",
+   "permitir_comentarios": 0,
+   "racha_local": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ],
+   "racha_visitante": [
+    "D",
+    "D",
+    "E",
+    "D",
+    "V"
+   ],
+   "tecnico_local": null,
+   "tecnico_visitante": null,
+   "total_comentarios": 0,
+   "visitante": "UD Barrial",
+   "visitante_retirado": 0
   },
   "19084": {
    "escudo_local": "sanIsidroEscudo.png",
@@ -55386,8 +55426,8 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56077,8 +56117,8 @@
     "V",
     "V",
     "V",
-    "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56248,11 +56288,11 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56493,11 +56533,11 @@
     "D"
    ],
    "racha_visitante": [
-    "D",
     "V",
     "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -56672,20 +56712,60 @@
    "visitante_retirado": 0
   },
   "22220": {
+   "arbitro_principal_nombre": null,
+   "asistente1_nombre": null,
+   "asistente2_nombre": null,
+   "campo_gps": "https://maps.app.goo.gl/YMZH5K4YNpNfcR3E6",
+   "campo_latitud": null,
+   "campo_longitud": null,
+   "club_padre_local": "Balompédica",
+   "club_padre_visitante": "Unión Tetir",
    "escudo_local": "100x100balompedicafuev.png",
    "escudo_visitante": "200x200uniontetir.png",
-   "estadio": null,
-   "estado": "no_iniciado",
-   "fecha_programada": "2026-12-18 18:00:00",
+   "estadio": "Valles Ortega",
+   "estado": "finalizado",
+   "fase_eliminatoria": "",
+   "fecha_programada": "2026-12-16 18:00:00",
+   "goleadores_local": null,
+   "goleadores_visitante": null,
+   "goles_ida_local": 0,
+   "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 12,
+   "hora_inicio": null,
    "id": 22220,
+   "id_local": 1831,
+   "id_visitante": 1834,
    "jornada": 9,
    "liga_id": 190,
    "local": "Balompédica",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamin Fuerteventura Grupo 3",
-   "visitante": "Unión Tetir"
+   "pen_local": "",
+   "pen_visit": "",
+   "penaltis_local": "",
+   "penaltis_visitante": "",
+   "permitir_comentarios": 1,
+   "racha_local": [
+    "V",
+    "V",
+    "D",
+    "V",
+    "D"
+   ],
+   "racha_visitante": [
+    "V",
+    "V",
+    "V",
+    "D",
+    "V"
+   ],
+   "tecnico_local": null,
+   "tecnico_visitante": null,
+   "total_comentarios": 0,
+   "visitante": "Unión Tetir",
+   "visitante_retirado": 0
   },
   "22221": {
    "escudo_local": "HerbaniaEscudo.png",
@@ -65495,7 +65575,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -65755,7 +65836,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -66016,20 +66098,56 @@
    "visitante": "Huracán C"
   },
   "25884": {
+   "arbitro_principal_nombre": null,
+   "asistente1_nombre": null,
+   "asistente2_nombre": null,
+   "campo_gps": "https://maps.app.goo.gl/eeMWR61QAYWEVFDX8",
+   "campo_latitud": null,
+   "campo_longitud": null,
+   "club_padre_local": "Acodetti CF",
+   "club_padre_visitante": "Gáldar CF",
    "escudo_local": "200x200acodetti.png",
    "escudo_visitante": "galdarEscudoColor.png",
-   "estadio": null,
-   "estado": "no_iniciado",
-   "fecha_programada": "2026-12-19 09:00:00",
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "estadio": "Mayordomía 1",
+   "estado": "finalizado",
+   "fase_eliminatoria": "",
+   "fecha_programada": "2026-12-16 17:00:00",
+   "goleadores_local": null,
+   "goleadores_visitante": null,
+   "goles_ida_local": 0,
+   "goles_ida_visitante": 0,
+   "goles_local": 5,
+   "goles_visitante": 3,
+   "hora_inicio": null,
    "id": 25884,
+   "id_local": 2480,
+   "id_visitante": 2477,
    "jornada": 3,
    "liga_id": 226,
    "local": "Acodetti CF",
+   "local_retirado": 0,
    "motivo_aplazado": null,
    "nombre_liga_partido": "Benjamín Gran Canaria Fase-A Grupo 1",
-   "visitante": "Gáldar CF"
+   "pen_local": "",
+   "pen_visit": "",
+   "penaltis_local": "",
+   "penaltis_visitante": "",
+   "permitir_comentarios": 1,
+   "racha_local": [
+    "V",
+    "D",
+    "V"
+   ],
+   "racha_visitante": [
+    "E",
+    "D",
+    "D"
+   ],
+   "tecnico_local": null,
+   "tecnico_visitante": null,
+   "total_comentarios": 0,
+   "visitante": "Gáldar CF",
+   "visitante_retirado": 0
   },
   "25885": {
    "escudo_local": "100x100veteranos.png",
@@ -75941,6 +76059,7 @@
    ],
    "racha_visitante": [
     "E",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -75988,6 +76107,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -76004,7 +76124,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.13503910,-15.48249950",
+   "campo_gps": "https://goo.gl/maps/eMyWhiRXaQ52",
    "campo_latitud": "28.13503910",
    "campo_longitud": "-15.48249950",
    "club_padre_local": "Costa Ayala",
@@ -76012,14 +76132,14 @@
    "escudo_local": "100x100costayala.png",
    "escudo_visitante": "glaucusEscudo.png",
    "estadio": "Costa Ayala",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 18:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 14,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 26409,
@@ -76038,9 +76158,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "E",
+    "V",
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D",
     "D"
    ],
@@ -87788,7 +87910,8 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -87895,6 +88018,7 @@
     "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -88159,7 +88283,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99222390,-15.37989270",
+   "campo_gps": "https://goo.gl/maps/HnuQiSsKUwdPGrxA8",
    "campo_latitud": "27.99222390",
    "campo_longitud": "-15.37989270",
    "club_padre_local": "Playa del Hombre",
@@ -88167,7 +88291,7 @@
    "escudo_local": "100x100playahombre.png",
    "escudo_visitante": "jinamarEscudo.png",
    "estadio": "MN Naño",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 17:30:00",
    "goleadores_local": null,
@@ -88175,7 +88299,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 15,
    "hora_inicio": null,
    "id": 27177,
    "id_local": 2602,
@@ -88193,10 +88317,12 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -90314,6 +90440,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D"
    ],
    "racha_visitante": [
@@ -90724,7 +90851,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11002080,-15.50542360",
+   "campo_gps": "https://maps.app.goo.gl/H7ZznwKDRmWNmhHz5",
    "campo_latitud": "28.11002080",
    "campo_longitud": "-15.50542360",
    "club_padre_local": "CD Santidad",
@@ -90732,15 +90859,15 @@
    "escudo_local": "100x100santidad.png",
    "escudo_visitante": "UDvecindario.png",
    "estadio": "Javier Armas",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-16 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 27310,
    "id_local": 2616,
@@ -90758,9 +90885,11 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
+    "D",
     "D"
    ],
    "tecnico_local": null,

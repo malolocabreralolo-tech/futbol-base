@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-19T13:17:13",
-  "2026-11-29": "2026-12-19T13:17:13",
+  "2026-11-28": "2026-12-19T15:06:50",
+  "2026-11-29": "2026-12-19T15:06:50",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-19T13:17:13",
+  "2026-12-05": "2026-12-19T15:06:50",
   "2026-12-06": "2026-12-13T01:41:51",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-19T13:17:13",
+  "2026-12-12": "2026-12-19T15:06:50",
   "2026-12-13": "2026-12-14T03:37:24",
   "2026-12-16": "2026-12-17T02:08:36",
   "2026-12-17": "2026-12-18T04:38:19",
-  "2026-12-18": "2026-12-19T13:17:13",
-  "2026-12-19": "2026-12-19T13:17:13"
+  "2026-12-18": "2026-12-19T15:06:50",
+  "2026-12-19": "2026-12-19T15:06:50"
  },
  "ligas": {
   "121": {
@@ -53880,10 +53880,10 @@
    "penaltis_visitante": "",
    "permitir_comentarios": 1,
    "racha_local": [
-    "E",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -54127,7 +54127,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.73814870,-13.87587760",
+   "campo_gps": "https://maps.app.goo.gl/5Lycnn2PtoSxMbEv8",
    "campo_latitud": "28.73814870",
    "campo_longitud": "-13.87587760",
    "club_padre_local": "CD Corralejo",
@@ -54135,7 +54135,7 @@
    "escudo_local": "corralejoEscudo.png",
    "escudo_visitante": "150x150villaverdenorte.png",
    "estadio": "Jonathan Sesma",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:00:00",
    "goleadores_local": null,
@@ -54143,7 +54143,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 18,
    "hora_inicio": null,
    "id": 22151,
    "id_local": 1819,
@@ -54167,10 +54167,10 @@
     "D"
    ],
    "racha_visitante": [
-    "E",
     "V",
     "V",
     "D",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -66959,7 +66959,8 @@
    ],
    "racha_visitante": [
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67065,7 +67066,8 @@
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67213,7 +67215,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -67369,7 +67372,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
@@ -67445,7 +67449,7 @@
    "escudo_local": "100x100firgas.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "Domingo Ponce",
-   "estado": "en_juego",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 18:30:00",
    "goleadores_local": null,
@@ -67497,7 +67501,7 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "200x200AtalayaSanPablo.png",
    "estadio": "Juan Guedes",
-   "estado": "en_juego",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:00:00",
    "goleadores_local": null,
@@ -67541,7 +67545,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.76320750,-15.59538140",
+   "campo_gps": "https://maps.app.goo.gl/MyZSN4X3hCWTR9j8A",
    "campo_latitud": "27.76320750",
    "campo_longitud": "-15.59538140",
    "club_padre_local": "CD Maspalomas",
@@ -67549,14 +67553,14 @@
    "escudo_local": "maspaTrainingEscudo.png",
    "escudo_visitante": "200x200huracan.png",
    "estadio": "Maspalomas 4",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 2,
    "goles_visitante": 0,
    "hora_inicio": null,
    "id": 25883,
@@ -67575,11 +67579,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -69622,7 +69628,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "E"
    ],
    "racha_visitante": [
     "V",
@@ -69733,7 +69740,8 @@
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -69988,7 +69996,8 @@
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -70260,7 +70269,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.76320750,-15.59538140",
+   "campo_gps": "https://maps.app.goo.gl/MyZSN4X3hCWTR9j8A",
    "campo_latitud": "27.76320750",
    "campo_longitud": "-15.59538140",
    "club_padre_local": "CD Maspalomas",
@@ -70268,15 +70277,15 @@
    "escudo_local": "maspaTrainingEscudo.png",
    "escudo_visitante": "200x200atleticograncanaria19-20.png",
    "estadio": "Maspalomas 4",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 3,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 26015,
    "id_local": 2490,
@@ -70294,11 +70303,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "E"
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "E"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -83225,7 +83236,8 @@
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -83272,6 +83284,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "D",
     "D",
     "D"
    ],
@@ -83537,6 +83550,7 @@
    ],
    "racha_visitante": [
     "D",
+    "D",
     "D"
    ],
    "tecnico_local": null,
@@ -83584,7 +83598,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "D",
@@ -83816,15 +83831,15 @@
    "escudo_local": "100x100veteranos.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "MN Sosa 2",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 12:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 3,
    "hora_inicio": null,
    "id": 26808,
    "id_local": 2566,
@@ -83842,11 +83857,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
+    "D",
     "D"
    ],
    "racha_visitante": [
     "V",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -93680,6 +93697,7 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
@@ -93733,7 +93751,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -94360,7 +94379,7 @@
    "escudo_local": "100x100puertoslaspalmas.png",
    "escudo_visitante": "100x100lasmajoreras.png",
    "estadio": "MN Sosa 2",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 10:30:00",
    "goleadores_local": null,
@@ -94368,7 +94387,7 @@
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
    "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 27316,
    "id_local": 2613,
@@ -94386,9 +94405,11 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],

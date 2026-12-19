@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-19T18:41:58",
-  "2026-11-29": "2026-12-19T18:41:58",
+  "2026-11-28": "2026-12-19T19:36:18",
+  "2026-11-29": "2026-12-19T19:36:18",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-19T18:41:58",
+  "2026-12-05": "2026-12-19T19:36:18",
   "2026-12-06": "2026-12-13T01:41:51",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-19T18:41:58",
+  "2026-12-12": "2026-12-19T19:36:18",
   "2026-12-13": "2026-12-14T03:37:24",
   "2026-12-16": "2026-12-17T02:08:36",
   "2026-12-17": "2026-12-18T04:38:19",
-  "2026-12-18": "2026-12-19T18:41:58",
-  "2026-12-19": "2026-12-19T18:41:58"
+  "2026-12-18": "2026-12-19T19:36:18",
+  "2026-12-19": "2026-12-19T19:36:18"
  },
  "ligas": {
   "121": {
@@ -72367,7 +72367,8 @@
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -72414,6 +72415,7 @@
    "permitir_comentarios": 1,
    "permitir_comentarios_liga": 1,
    "racha_local": [
+    "V",
     "V",
     "V"
    ],
@@ -72772,6 +72774,7 @@
    ],
    "racha_visitante": [
     "V",
+    "V",
     "V"
    ],
    "tecnico_local": null,
@@ -72819,7 +72822,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -72992,7 +72996,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.11365440,-15.45386210",
+   "campo_gps": "https://goo.gl/maps/jLjGK6J2nPu6NvbR8",
    "campo_latitud": "28.11365440",
    "campo_longitud": "-15.45386210",
    "club_padre_local": "Las Torres",
@@ -73000,15 +73004,15 @@
    "escudo_local": "100x100lastorres.png",
    "escudo_visitante": "100x100veteranos.png",
    "estadio": "Las Torres",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 16:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 9,
+   "goles_visitante": 2,
    "hora_inicio": null,
    "id": 26148,
    "id_local": 2504,
@@ -73026,11 +73030,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,

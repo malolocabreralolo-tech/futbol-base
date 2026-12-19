@@ -1,4 +1,4 @@
-const CACHE_NAME = 'futbolbase-v20261219i';
+const CACHE_NAME = 'futbolbase-v20261219j';
 const CRESTS_CACHE = 'futbolbase-escudos-21f9b5f8';
 const OFFLINE_URL = './index.html';
 

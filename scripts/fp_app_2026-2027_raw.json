@@ -51,20 +51,20 @@
   "2026-11-25": "2026-11-26T09:48:25",
   "2026-11-26": "2026-11-27T02:47:44",
   "2026-11-27": "2026-12-03T02:17:47",
-  "2026-11-28": "2026-12-19T07:49:34",
-  "2026-11-29": "2026-12-19T07:49:34",
+  "2026-11-28": "2026-12-19T09:41:24",
+  "2026-11-29": "2026-12-19T09:41:24",
   "2026-12-03": "2026-12-04T03:14:57",
   "2026-12-04": "2026-12-05T01:42:06",
-  "2026-12-05": "2026-12-19T07:49:34",
+  "2026-12-05": "2026-12-19T09:41:24",
   "2026-12-06": "2026-12-13T01:41:51",
   "2026-12-10": "2026-12-11T03:07:29",
   "2026-12-11": "2026-12-12T07:27:19",
-  "2026-12-12": "2026-12-19T07:49:34",
+  "2026-12-12": "2026-12-19T09:41:24",
   "2026-12-13": "2026-12-14T03:37:24",
   "2026-12-16": "2026-12-17T02:08:36",
   "2026-12-17": "2026-12-18T04:38:19",
-  "2026-12-18": "2026-12-19T07:49:34",
-  "2026-12-19": "2026-12-19T07:49:34"
+  "2026-12-18": "2026-12-19T09:41:24",
+  "2026-12-19": "2026-12-19T09:41:24"
  },
  "ligas": {
   "121": {
@@ -34784,7 +34784,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -35340,7 +35340,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -35586,15 +35586,15 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "100x100unionviera.png",
    "estadio": "Juan Guedes",
-   "estado": "no_iniciado",
+   "estado": "finalizado",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 19:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
+   "goles_local": 2,
+   "goles_visitante": 6,
    "hora_inicio": null,
    "id": 19237,
    "id_local": 1351,
@@ -35615,7 +35615,7 @@
     "V",
     "V",
     "V",
-    "V"
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -67007,11 +67007,13 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67267,7 +67269,8 @@
    ],
    "racha_visitante": [
     "E",
-    "D"
+    "D",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67314,7 +67317,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "racha_visitante": [
     "D",
@@ -67368,6 +67372,7 @@
     "D"
    ],
    "racha_visitante": [
+    "V",
     "V",
     "V"
    ],
@@ -67432,7 +67437,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com28.10390930,-15.56525020",
+   "campo_gps": "https://goo.gl/maps/dk1P853zEEF2",
    "campo_latitud": "28.10390930",
    "campo_longitud": "-15.56525020",
    "club_padre_local": "CD Firgas",
@@ -67440,16 +67445,16 @@
    "escudo_local": "100x100firgas.png",
    "escudo_visitante": "100x100arucas.png",
    "estadio": "Domingo Ponce",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 18:30:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 7,
+   "goles_visitante": 4,
+   "hora_inicio": "2026-12-18 17:01:37",
    "id": 25881,
    "id_local": 2476,
    "id_visitante": 2483,
@@ -67466,11 +67471,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "E",
-    "D"
+    "D",
+    "V"
    ],
    "racha_visitante": [
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -67490,16 +67497,16 @@
    "escudo_local": "100x100tamaraceite.png",
    "escudo_visitante": "200x200AtalayaSanPablo.png",
    "estadio": "Juan Guedes",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-18 17:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
+   "goles_local": 5,
    "goles_visitante": 0,
-   "hora_inicio": null,
+   "hora_inicio": "2026-12-18 17:01:36",
    "id": 25882,
    "id_local": 2478,
    "id_visitante": 2482,
@@ -67516,11 +67523,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "V",
+    "V",
     "V"
    ],
    "racha_visitante": [
     "D",
-    "V"
+    "V",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -74987,7 +74996,8 @@
    ],
    "racha_visitante": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -75039,7 +75049,8 @@
    ],
    "racha_visitante": [
     "V",
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
@@ -75240,7 +75251,8 @@
    "permitir_comentarios_liga": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "V",
@@ -75483,7 +75495,7 @@
    "arbitro_principal_nombre": null,
    "asistente1_nombre": null,
    "asistente2_nombre": null,
-   "campo_gps": "https://google.com27.99282590,-15.40841020",
+   "campo_gps": "https://maps.app.goo.gl/7sQgRh3nYeDh5UMb6",
    "campo_latitud": "27.99282590",
    "campo_longitud": "-15.40841020",
    "club_padre_local": "CD Calero",
@@ -75491,16 +75503,16 @@
    "escudo_local": "100x100calero2018.png",
    "escudo_visitante": "100x100laslongueras.png",
    "estadio": "El Calero",
-   "estado": "no_iniciado",
+   "estado": "en_juego",
    "fase_eliminatoria": "",
    "fecha_programada": "2026-12-19 09:00:00",
    "goleadores_local": null,
    "goleadores_visitante": null,
    "goles_ida_local": 0,
    "goles_ida_visitante": 0,
-   "goles_local": 0,
-   "goles_visitante": 0,
-   "hora_inicio": null,
+   "goles_local": 1,
+   "goles_visitante": 6,
+   "hora_inicio": "2026-12-18 16:49:34",
    "id": 26278,
    "id_local": 2517,
    "id_visitante": 2519,
@@ -75517,11 +75529,13 @@
    "permitir_comentarios": 1,
    "racha_local": [
     "D",
-    "E"
+    "E",
+    "D"
    ],
    "racha_visitante": [
     "V",
-    "E"
+    "E",
+    "V"
    ],
    "tecnico_local": null,
    "tecnico_visitante": null,
